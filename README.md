@@ -31,7 +31,7 @@ In this project, the different payment methods are the strategies.
 - `CashOnDeliveryPayment.java`
 - `Item.java`
 - `ShoppingCart.java`
-- `ShopEaseDemo.java`
+- `JavaApplication57.java`
 
 ## How It Works
 1. The client creates an `Item`.
